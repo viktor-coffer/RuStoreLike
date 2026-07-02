@@ -7,11 +7,7 @@ Compose и реализует витрину, категории, поиск, к
 Источник данных сейчас локальный: каталог, иконки, скриншоты и APK лежат в `app/src/main/assets`,
 поэтому приложение работает без внешнего backend.
 
-<img height="400" alt="Onboarding" src="https://github.com/viktor-coffer/RuStoreLike/raw/main/docs/pics/photo_1_2026-07-02_18-22-40.jpg">
-<img height="400" alt="Витрина" src="https://github.com/viktor-coffer/RuStoreLike/raw/main/docs/pics/photo_2_2026-07-02_18-22-40.jpg">
-<img height="400" alt="Фильтрация" src="https://github.com/viktor-coffer/RuStoreLike/raw/main/docs/pics/photo_3_2026-07-02_18-22-40.jpg">
-<img height="400" alt="Карточка" src="https://github.com/viktor-coffer/RuStoreLike/raw/main/docs/pics/photo_4_2026-07-02_18-22-40.jpg">
-<img height="400" alt="Поиск" src="https://github.com/viktor-coffer/RuStoreLike/raw/main/docs/pics/photo_5_2026-07-02_18-22-40.jpg">
+<img height="400" alt="Onboarding" src="https://github.com/viktor-coffer/RuStoreLike/raw/main/docs/pics/photo_1_2026-07-02_18-22-40.jpg"><img height="400" alt="Витрина" src="https://github.com/viktor-coffer/RuStoreLike/raw/main/docs/pics/photo_2_2026-07-02_18-22-40.jpg"><img height="400" alt="Фильтрация" src="https://github.com/viktor-coffer/RuStoreLike/raw/main/docs/pics/photo_3_2026-07-02_18-22-40.jpg"><img height="400" alt="Карточка" src="https://github.com/viktor-coffer/RuStoreLike/raw/main/docs/pics/photo_4_2026-07-02_18-22-40.jpg"><img height="400" alt="Поиск" src="https://github.com/viktor-coffer/RuStoreLike/raw/main/docs/pics/photo_5_2026-07-02_18-22-40.jpg">
 
 ## Что реализовано
 
@@ -129,4 +125,4 @@ gradlew.bat assembleDebug
 
 ## Видео
 
-[ССЫЛКА НА ВИДЕО]
+[ССЫЛКА НА ВИДЕО](https://disk.yandex.ru/i/anzU4_aEl3ZiCw)
